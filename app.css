@@ -80,3 +80,5 @@ nav{position:fixed;inset-inline:0;bottom:0;background:#fffdfbf5;border-top:1px s
 @media (prefers-reduced-motion:no-preference){.stp.n2 figure{animation:st2 3s infinite;animation-delay:calc(var(--k)*1.5s)}.stp.n3 figure{animation:st3 4.5s infinite;animation-delay:calc(var(--k)*1.5s)}@keyframes st2{0%,42%{transform:scale(1.04)}50%,92%{transform:scale(.94)}100%{transform:scale(1.04)}}@keyframes st3{0%,28%{transform:scale(1.04)}36%,94%{transform:scale(.93)}100%{transform:scale(1.04)}}}
 @media (max-height:500px) and (orientation:landscape){.scn img{max-width:46vh}}
 .num .pic b{top:auto;bottom:8px}.gr[style*="repeat(3"] .pic{padding:4px}.gr[style*="repeat(3"] .pic img{border-radius:18px}
+
+.cmp{position:relative;display:block;height:100%;aspect-ratio:1;max-width:100%;margin:auto}.cmp img{position:absolute;width:auto!important;border-radius:0!important;object-fit:fill!important;max-width:none}.pic.pcm{padding:2px}.silh img{filter:brightness(0) opacity(.82);border-radius:0!important}
