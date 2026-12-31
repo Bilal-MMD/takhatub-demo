@@ -3,13 +3,13 @@
 {const D=window.DATA
 D.base=Object.keys(D.words)
 Object.assign(D.words,{
-apple:['تفاحة','تفاحة'],banana:['موزة','موزة'],orange:['برتقانة','برتقالة'],grape:['عنب','عنب'],lemon:['لمونة','ليمونة'],pomeg:['رمانة','رمانة'],melon:['بطيخ','دلاع'],straw:['فراولة','فراولة'],
-horse:['حصان','حصان'],bear:['دب','دب'],duck:['بطة','بطة'],fox:['تعلب','ثعلب'],giraf:['زرافة','زرافة'],frog:['ضفدعة','ضفدعة'],gazel:['غزالة','غزالة'],tiger:['نمر','نمر'],
-carrot:['جزرة','جزرة'],corn:['درة','ذرة'],tomato:['طماطم','طماطم'],cucum:['خيارة','خيارة'],potato:['بطاطس','بطاطا'],onion:['بصلة','بصلة'],eggpl:['بتنجان','باذنجان'],
+apple:['تفاحة','تفاحة'],banana:['موزة','موزة'],orange:['برتقالة','برتقالة'],grape:['عنب','عنب'],lemon:['ليمونة','ليمونة'],pomeg:['رمانة','رمانة'],melon:['بطيخ','دلاع'],straw:['فراولة','فراولة'],
+horse:['حصان','حصان'],bear:['دب','دب'],duck:['بطة','بطة'],fox:['ثعلب','ثعلب'],giraf:['زرافة','زرافة'],frog:['ضفدعة','ضفدعة'],gazel:['غزالة','غزالة'],tiger:['نمر','نمر'],
+carrot:['جزرة','جزرة'],corn:['ذرة','ذرة'],tomato:['طماطم','طماطم'],cucum:['خيارة','خيارة'],potato:['بطاطس','بطاطا'],onion:['بصلة','بصلة'],eggpl:['باذنجان','باذنجان'],
 eye:['عين','عين'],nose:['مناخير','خشم'],mouth:['بُق','فم'],ear:['ودن','وذن'],teeth:['سنان','سنان'],hair:['شعر','شعر'],hand:['إيد','يد'],finger:['صباع','صبع'],foot:['رِجل','رِجل'],knee:['ركبة','ركبة'],
 shirt:['تيشيرت','مريول'],pants:['بنطلون','سروال'],shoes:['جزمة','كندرة'],socks:['شراب','شخشير'],cap:['كاب','طاقية'],jacket:['جاكيت','جاكيت'],
 b_eat:['بياكل','ياكل'],b_drink:['بيشرب','يشرب'],b_sleep:['نايم','راقد'],b_run:['بيجري','يجري'],b_read:['بيقرا','يقرا'],b_write:['بيكتب','يكتب'],b_wash:['بيغسل إيده','يغسل يديه'],b_brush:['بيغسل سنانه','يغسل سنانه'],b_play:['بيلعب كورة','يلعب كورة'],
-k_red:['أحمر','أحمر'],k_yellow:['أصفر','أصفر'],k_blue:['أزرق','أزرق'],k_green:['أخضر','أخضر'],k_orangec:['برتقاني','برتقالي'],k_purple:['بنفسجي','بنفسجي'],k_brown:['بني','بني'],k_black:['أسود','أسود'],
+k_red:['أحمر','أحمر'],k_yellow:['أصفر','أصفر'],k_blue:['أزرق','أزرق'],k_green:['أخضر','أخضر'],k_orangec:['برتقالي','برتقالي'],k_purple:['بنفسجي','بنفسجي'],k_brown:['بني','بني'],k_black:['أسود','أسود'],
 z_circle:['دايرة','دائرة'],z_square:['مربع','مربع'],z_tri:['مثلث','مثلث'],z_rect:['مستطيل','مستطيل'],z_star:['نجمة','نجمة'],z_oval:['بيضاوي','بيضاوي'],
 car:['عربية','سيارة'],bus:['أوتوبيس','حافلة'],train:['قطر','قطار'],bike:['عجلة','دراجة'],plane:['طيارة','طيارة'],boat:['مركب','فلوكة'],moto:['موتوسيكل','موتو'],
 spoon:['معلقة','كاشيك'],plate:['طبق','صحن'],cup:['كوباية','طاسة'],towel:['فوطة','منشفة'],comb:['مشط','مشط'],tbrush:['فرشة سنان','فرشة سنان'],soap:['صابونة','صابونة'],key:['مفتاح','مفتاح'],pillow:['مخدة','مخدة'],
@@ -19,22 +19,57 @@ c_on:['القطة فوق الصندوق','القطوسة فوق الصندوق']
 h_dirty:['إيدين وسخة','يدين وسخين'],h_clean:['إيدين نضيفة','يدين نظاف'],p_full:['طبق مليان','صحن مليان'],p_empty:['طبق فاضي','صحن فاضي'],
 doctor:['دكتور','دكتور'],teacher:['مُدرّسة','معلمة'],baker:['خبّاز','خبّاز'],fire:['راجل المطافي','رجل الإطفاء'],kitchen:['المطبخ','المطبخ'],school:['المدرسة','المدرسة'],garden:['الجنينة','الجنينة'],bath:['الحمام','الحمام'],room:['أوضة النوم','غرفة النوم'],
 o_ball:['البالونة فرقعت','البالونة طرشقت'],o_ice:['الآيس كريم ساح','الآيس كريم ذاب'],o_glass:['الكوباية اتكسرت','الكوب انكسر'],pl_ok:['الزرعة كبرت','النبتة كبرت'],water:['مية','ماء'],
-q_egg1:['بيضة','دحية'],q_egg2:['البيضة بتفقس','الدحية تفقس'],q_egg3:['كتكوت','فلوس'],q_pl1:['بذرة','بذرة'],q_pl2:['زرعة صغيرة','نبتة صغيرة'],q_pl3:['وردة كبيرة','وردة كبيرة'],q_or1:['برتقان','برتقال'],q_or2:['بنعصر البرتقان','نعصروا البرتقال'],q_or3:['عصير','عصير'],
+q_egg1:['بيضة','دحية'],q_egg2:['البيضة بتفقس','الدحية تفقس'],q_egg3:['كتكوت','فلوس'],q_pl1:['بذرة','بذرة'],q_pl2:['زرعة صغيرة','نبتة صغيرة'],q_pl3:['وردة كبيرة','وردة كبيرة'],q_or1:['برتقال','برتقال'],q_or2:['بنعصر البرتقال','نعصروا البرتقال'],q_or3:['عصير','عصير'],
 s1a:['سليم بيلعب بالكورة','سليم يلعب بالكورة'],s1b:['الكورة فوق الشجرة','الكورة فوق الشجرة'],s1c:['بابا بيجيب الكورة','بابا يجيب في الكورة'],s1d:['سليم فرحان','سليم فرحان'],
 s2a:['ليلى لقت قطة','ليلى لقت قطوسة'],s2b:['ليلى خدتها البيت','ليلى خذتها للبيت'],s2c:['ليلى بتنشفها','ليلى تنشف فيها'],s2d:['القطة نامت','القطوسة رقدت']})
+// توسعة 31 ديسمبر
+Object.assign(D.words,{milk:['لبن','حليب'],mango:['مانجو','مانجو'],guava:['جوافة','جوافة'],peach:['خوخة','خوخة'],pear:['كمثرى','كمثرى'],kiwi:['كيوي','كيوي'],pine:['أناناس','أناناس'],fig:['تين','كرموس'],dates:['بلح','تمر'],cherry:['كريز','كرز'],apricot:['مشمش','مشمش'],
+mandar:['يوسفي','يوسفي'],plum:['برقوق','برقوق'],cantal:['كنتالوب','شمام'],prickly:['تين شوكي','هندي'],coco:['جوز هند','جوز هند'],avoc:['أفوكادو','أفوكادو'],mulber:['توت','توت'],okra:['بامية','بامية'],peas:['بسلة','جلبانة'],garlic:['ثوم','ثوم'],
+cabbage:['كرنب','كرنب'],caulif:['قرنبيط','قرنبيط'],zucch:['كوسة','كوسة'],pepper:['فلفل','فلفل'],chili:['شطة','فلفل حار'],beet:['بنجر','بنجر'],beans:['فاصوليا','فاصوليا'],sweetp:['بطاطا','بطاطا حلوة'],brocc:['بروكلي','بروكلي'],eleph:['فيل','فيل'],
+monkey:['قرد','قرد'],camel:['جمل','جمل'],cow:['بقرة','بقرة'],sheep:['خروف','خروف'],goat:['معزة','معزة'],dog:['كلب','كلب'],rabbit:['أرنب','أرنب'],donkey:['حمار','حمار'],rooster:['ديك','سردوك'],hen:['فرخة','دجاجة'],
+croc:['تمساح','تمساح'],turtle:['سلحفاة','سلحفاة'],snake:['ثعبان','ثعبان'],mouse:['فأر','فأر'],hippo:['فرس النهر','فرس النهر'],rhino:['وحيد القرن','وحيد القرن'],zebra:['حمار وحشي','حمار وحشي'],wolf:['ذئب','ذئب'],kang:['كنغر','كنغر'],pigeon:['حمامة','حمامة'],
+parrot:['ببغاء','ببغاء'],sparrow:['عصفورة','عصفور'],owl:['بومة','بومة'],eagle:['نسر','نسر'],ostrich:['نعامة','نعامة'],peacock:['طاووس','طاووس'],penguin:['بطريق','بطريق'],crow:['غراب','غراب'],goose:['وزة','وزة'],bee:['نحلة','نحلة'],
+butter:['فراشة','فراشة'],ant:['نملة','نملة'],lady:['دعسوقة','دعسوقة'],spider:['عنكبوت','عنكبوت'],dolphin:['دولفين','دولفين'],whale:['حوت','بالينة'],octo:['أخطبوط','أخطبوط'],crab:['كابوريا','سلطعون'],shrimp:['جمبري','جمبري'],skirt:['جيبة','جونلة'],
+sweater:['بلوفر','مالية'],scarf:['كوفية','كوفية'],gloves:['جوانتي','قفازات'],pajama:['بيجامة','بيجامة'],slipper:['شبشب','شبشب'],sandal:['صندل','صندل'],belt:['حزام','حزام'],shorts:['شورت','شورت'],cshirt:['قميص','قميص'],coat:['بالطو','كبوت'],
+boots:['بوت','بوت'],tie:['كرافتة','كرافتة'],hijab:['طرحة','شال'],bag:['شنطة مدرسة','شنطة مدرسة'],glasses:['نظارة','نظارة'],what:['طاقية صوف','طاقية صوف'],galab:['جلابية','جلابية'],purse:['شنطة إيد','شنطة يد'],vest:['صديري','فرملة'],truck:['عربية نقل','شاحنة'],
+ambul:['عربية إسعاف','سيارة إسعاف'],taxi:['تاكسي','تاكسي'],heli:['هليكوبتر','هليكوبتر'],tuktuk:['توكتوك','توكتوك'],ship:['سفينة','باخرة'],firet:['عربية مطافي','سيارة إطفاء'],tractor:['جرار','جرار'],police:['عربية شرطة','سيارة شرطة'],metro:['مترو','مترو'],tram:['ترام','ترام'],
+scoot:['سكوتر','سكوتر'],balloon:['منطاد','منطاد'],carriage:['حنطور','كروسة'],garbage:['عربية زبالة','سيارة قمامة'],excav:['حفار','حفار'],minib:['ميكروباص','ميكروباص'],crane:['ونش','ونش'],fork:['شوكة','فرشيطة'],knife:['سكينة','سكين'],pot:['حلة','طنجرة'],
+fridge:['ثلاجة','ثلاجة'],tv:['تليفزيون','تلفزيون'],phone:['موبايل','نقال'],table:['ترابيزة','طاولة'],washer:['غسالة','غسالة'],stove:['بوتاجاز','كوجينة'],broom:['مقشة','مكنسة'],bucket:['جردل','سطل'],iron:['مكواة','مكواة'],fan:['مروحة','مروحة'],
+mirror:['مراية','مراية'],sofa:['كنبة','كنبة'],ward:['دولاب','دولاب'],sciss:['مقص','مقص'],tissue:['مناديل','مناديل'],clock:['ساعة حيطة','ساعة حائط'],kettle:['غلاية','غلاية'],pita:['عيش','خبز'],egg:['بيض','دحي'],cheese:['جبنة','جبنة'],
+rice:['رز','رز'],chick:['فرخة مشوية','دجاج مشوي'],grfish:['سمكة مشوية','حوت مشوي'],pasta:['مكرونة','مكرونة'],foul:['فول','فول'],falafel:['طعمية','فلافل'],pizza:['بيتزا','بيتزا'],sandw:['ساندوتش','سندويتش'],cake:['كيكة','كيكة'],icecr:['آيس كريم','آيس كريم'],
+choco:['شوكولاتة','شوكولاتة'],honey:['عسل','عسل'],juice:['عصير','عصير'],tea:['شاي','شاهي'],bottle:['مية','ماء'],yogurt:['زبادي','زبادي'],soup:['شوربة','شربة'],eraser:['أستيكة','ممحاة'],sharp:['براية','براية'],crayon:['ألوان','ألوان'],
+story:['قصة','قصة'],glue:['صمغ','صمغ'],paint:['ألوان مية','ألوان مائية'],doll:['عروسة','عروسة'],teddy:['دبدوب','دبدوب'],blocks:['مكعبات','مكعبات'],kite:['طيارة ورق','طيارة ورق'],puzzle:['بازل','بازل'],drum:['طبلة','طبلة'],toycar:['عربية لعبة','سيارة لعبة'],
+swing:['مرجيحة','مرجيحة'],slide:['زحليقة','زحليقة'],seesaw:['ميزان مراجيح','ميزان مراجيح'],top:['نحلة خشب','بلبل'],rope:['حبل','حبل'],whistle:['صفارة','صفارة'],rings:['حلقات','حلقات'],k_white:['أبيض','أبيض'],k_grey:['رمادي','رمادي'],k_pink:['بمبي','وردي'],
+k_sky:['لبني','سماوي'],k_gold:['ذهبي','ذهبي'],k_navy:['كحلي','كحلي'],z_penta:['خماسي','خماسي'],z_hexa:['سداسي','سداسي'],z_diam:['معيّن','معيّن'],z_heart:['قلب','قلب'],z_cres:['هلال','هلال']})
+Object.assign(D.words,{j_eng:['مهندس','مهندس'],j_nurse:['ممرضة','ممرضة'],j_police:['ظابط شرطة','شرطي'],j_farmer:['فلاح','فلاح'],j_carp:['نجار','نجار'],j_plumb:['سباك','سباك'],j_paint:['نقاش','دهان'],j_barber:['حلاق','حلاق'],
+j_tailor:['خياطة','خياطة'],j_butch:['جزار','جزار'],j_fisher:['صياد','صياد'],j_pilot:['طيار','طيار'],j_chef:['طباخ','طباخ'],j_driver:['سواق','سواق'],j_mech:['ميكانيكي','ميكانيكي'],j_clean:['عامل نظافة','عامل نظافة'],
+j_dent:['دكتورة سنان','دكتورة سنان'],j_vet:['دكتور بيطري','دكتور بيطري'],j_green:['فكهاني','خضّار'],j_photo:['مصورة','مصورة'],v_sit:['قاعد','قاعد'],v_stand:['واقف','واقف'],v_jump:['بينط','ينقز'],v_cry:['بيعيط','يبكي'],
+v_laugh:['بيضحك','يضحك'],v_draw:['بيرسم','يرسم'],v_comb:['بيسرح شعره','يمشط في شعره'],v_open:['بيفتح الباب','يفتح في الباب'],v_climb:['طالع السلم','طالع في الدروج'],v_bike:['راكب العجلة','راكب الدراجة'],v_water:['بيسقي الزرع','يسقي في الزرع'],v_build:['بيبني بالمكعبات','يبني بالمكعبات'],
+v_sweep:['بيكنس','يكنس'],v_throw:['بيرمي الكورة','يرمي في الكورة'],v_hug:['بيحضن الدبدوب','يحضن في الدبدوب'],v_phone:['بيتكلم في التليفون','يتكلم في التلفون'],v_music:['بيسمع','يسمع'],v_clap:['بيسقف','يصفق'],v_wave:['بيقول باي باي','يقول باي باي'],v_shoe:['بيلبس جزمته','يلبس في كندرته'],
+p_face:['وش','وجه'],p_tongue:['لسان','لسان'],p_neck:['رقبة','رقبة'],p_elbow:['كوع','كوع'],p_shoul:['كتف','كتف'],p_chin:['دقن','ذقن'],p_nail:['ضوافر','أظافر']})
 // التعريف بـ«الـ» للكلمات اللي مش كلمة واحدة
-const AL={tbrush:['فرشة السنان','فرشة السنان'],tpaste:['معجون السنان','معجون السنان'],glass:['كوباية اللبن','كوب الحليب']}
+const AL={j_police:['ظابط الشرطة','الشرطي'],j_clean:['عامل النظافة','عامل النظافة'],j_dent:['دكتورة السنان','دكتورة السنان'],j_vet:['الدكتور البيطري','الدكتور البيطري'],fire:['راجل المطافي','رجل الإطفاء'],
+prickly:['التين الشوكي','الهندي'],coco:['جوز الهند','جوز الهند'],chili:['الشطة','الفلفل الحار'],sweetp:['البطاطا','البطاطا الحلوة'],hippo:['فرس النهر','فرس النهر'],rhino:['وحيد القرن','وحيد القرن'],zebra:['الحمار الوحشي','الحمار الوحشي'],bag:['شنطة المدرسة','شنطة المدرسة'],what:['طاقية الصوف','طاقية الصوف'],purse:['شنطة الإيد','شنطة اليد'],truck:['عربية النقل','الشاحنة'],ambul:['عربية الإسعاف','سيارة الإسعاف'],firet:['عربية المطافي','سيارة الإطفاء'],police:['عربية الشرطة','سيارة الشرطة'],garbage:['عربية الزبالة','سيارة القمامة'],clock:['ساعة الحيطة','ساعة الحائط'],chick:['الفرخة المشوية','الدجاج المشوي'],grfish:['السمكة المشوية','الحوت المشوي'],icecr:['الآيس كريم','الآيس كريم'],paint:['ألوان المية','الألوان المائية'],kite:['طيارة الورق','طيارة الورق'],toycar:['العربية اللعبة','السيارة اللعبة'],seesaw:['ميزان المراجيح','ميزان المراجيح'],top:['النحلة الخشب','البلبل'],
+tbrush:['فرشة السنان','فرشة السنان'],tpaste:['معجون السنان','معجون السنان'],glass:['كوباية اللبن','كوب الحليب']}
 D.cats=[
-{n:['فواكه','فواكه'],w:['apple','banana','orange','grape','melon','straw','lemon','pomeg']},
-{n:['حيوانات','حيوانات'],w:['cat','lion','duck','fish','horse','bear','giraf','fox','frog','gazel','tiger']},
-{n:['خضروات','خضروات'],w:['tomato','cucum','carrot','potato','onion','eggpl','corn','lett']},
-{n:['أجزاء الجسم','أجزاء الجسم'],w:['eye','nose','mouth','ear','teeth','hair','hand','finger','foot','knee']},
-{n:['ملابس','ملابس'],w:['shirt','pants','shoes','socks','cap','jacket','dress']},
-{n:['أفعال','أفعال'],t:1,w:['b_eat','b_drink','b_sleep','b_run','b_read','b_write','b_wash','b_brush','b_play']},
-{n:['ألوان','ألوان'],t:2,w:['k_red','k_yellow','k_blue','k_green','k_orangec','k_purple','k_brown','k_black']},
-{n:['أشكال','أشكال'],w:['z_circle','z_square','z_tri','z_rect','z_star','z_oval']},
-{n:['مواصلات','مواصلات'],w:['car','bus','train','bike','plane','boat','moto']},
-{n:['أدوات منزلية وشخصية','أدوات منزلية وشخصية'],w:['spoon','plate','cup','towel','comb','tbrush','soap','key','pillow','chair','bed']}]
+{n:['فواكه','فواكه'],w:['apple','banana','orange','grape','melon','straw','lemon','pomeg','mango','guava','peach','pear','kiwi','pine','fig','dates','cherry','apricot','mandar','plum','cantal','prickly','coco','avoc','mulber']},
+{n:['حيوانات','حيوانات'],w:['cat','lion','eleph','monkey','camel','cow','sheep','goat','dog','rabbit','donkey','horse','giraf','fox','bear','tiger','gazel','zebra','wolf','kang','hippo','rhino','croc','turtle','snake','frog','mouse']},
+{n:['خضروات','خضروات'],w:['tomato','cucum','carrot','potato','onion','eggpl','corn','lett','okra','peas','garlic','cabbage','caulif','zucch','pepper','chili','beet','beans','sweetp','brocc']},
+{n:['أجزاء الجسم','أجزاء الجسم'],w:['eye','nose','mouth','ear','teeth','hair','hand','finger','foot','knee','p_face','p_tongue','p_neck','p_elbow','p_shoul','p_chin','p_nail']},
+{n:['ملابس','ملابس'],w:['shirt','pants','shoes','socks','cap','jacket','dress','skirt','sweater','scarf','gloves','pajama','slipper','sandal','belt','shorts','cshirt','coat','boots','tie','hijab','bag','glasses','what','galab','purse','vest']},
+{n:['أفعال','أفعال'],t:1,w:['b_eat','b_drink','b_sleep','b_run','b_read','b_write','b_wash','b_brush','b_play','v_sit','v_stand','v_jump','v_cry','v_laugh','v_draw','v_comb','v_open','v_climb','v_bike','v_water','v_build','v_sweep','v_throw','v_hug','v_phone','v_music','v_clap','v_wave','v_shoe']},
+{n:['ألوان','ألوان'],t:2,w:['k_red','k_yellow','k_blue','k_green','k_orangec','k_purple','k_brown','k_black','k_white','k_grey','k_pink','k_sky','k_gold','k_navy']},
+{n:['أشكال','أشكال'],w:['z_circle','z_square','z_tri','z_rect','z_star','z_oval','z_heart','z_diam','z_cres','z_penta','z_hexa']},
+{n:['مواصلات','مواصلات'],w:['car','bus','train','bike','plane','boat','moto','truck','ambul','taxi','heli','tuktuk','ship','firet','tractor','police','metro','tram','scoot','balloon','carriage','garbage','excav','minib','crane']},
+{n:['أدوات منزلية وشخصية','أدوات منزلية وشخصية'],w:['spoon','plate','cup','towel','comb','tbrush','soap','key','pillow','chair','bed','fork','knife','pot','fridge','tv','phone','table','washer','stove','broom','bucket','iron','fan','mirror','sofa','ward','sciss','tissue','clock','kettle','lamp','umbr','lock','ladder']},
+{n:['طيور','طيور'],w:['duck','rooster','hen','pigeon','parrot','sparrow','owl','eagle','ostrich','peacock','penguin','crow','goose']},
+{n:['حشرات وكائنات بحرية','حشرات وكائنات بحرية'],w:['bee','butter','ant','lady','spider','fish','dolphin','whale','octo','crab','shrimp']},
+{n:['أكل وشرب','أكل وشرب'],w:['pita','egg','cheese','rice','chick','grfish','pasta','foul','falafel','pizza','sandw','cake','icecr','choco','honey','juice','tea','bottle','milk','yogurt','soup']},
+{n:['المدرسة والألعاب','المدرسة والألعاب'],w:['bag','pencil','book','eraser','sharp','ruler','crayon','story','glue','paint','ball','doll','teddy','blocks','kite','puzzle','drum','toycar','swing','slide','seesaw','top','rope','whistle','rings']},
+{n:['وظايف','وظائف'],w:['doctor','teacher','baker','fire','j_eng','j_nurse','j_police','j_farmer','j_carp','j_plumb','j_paint','j_barber','j_tailor','j_butch','j_fisher','j_pilot','j_chef','j_driver','j_mech','j_clean','j_dent','j_vet','j_green','j_photo']}]
+// حاجات شبه بعض: ماتظهرش مع بعض في نفس السؤال
+const NEAR=`doctor j_dent j_vet j_nurse|j_farmer j_green|j_plumb j_mech j_eng|j_paint j_clean|orange mandar apricot peach|melon cantal|cherry plum|cucum zucch|rooster hen|potato sweetp|cabbage lett brocc|pepper chili|gazel goat|wolf fox dog|tiger lion cat|horse donkey zebra|ship boat|metro train tram|ambul minib bus|truck garbage firet|car taxi police|excav crane tractor|bike moto scoot|jacket coat vest|shoes boots slipper sandal socks|cap what|shirt sweater cshirt pajama|pants shorts|scarf hijab|bag purse|skirt dress galab|k_blue k_navy k_sky|k_red k_pink k_orangec|k_yellow k_gold k_orangec|k_grey k_white|k_black k_navy|k_brown k_gold|z_circle z_oval|z_square z_rect z_diam|z_penta z_hexa z_circle|book story|crayon paint pencil|fish grfish|cup glass|spoon fork|clock watch|eagle owl pigeon sparrow|duck goose|crab shrimp|dolphin whale|mouth teeth p_chin p_tongue p_face|nose p_face eye ear hair|hand finger p_nail|foot knee|p_neck p_chin p_shoul|p_elbow p_shoul|v_sit v_laugh v_clap v_music|v_stand v_wave|b_run v_jump|b_play v_throw|b_write v_draw|k_purple k_navy|foul soup|chick falafel|juice tea|rice yogurt`.split('|').map(x=>x.split(' '))
+const far=(a,o)=>!NEAR.some(g=>g.includes(a)&&g.includes(o))
 const S=(id,k,g,x)=>Object.assign(D.stages[id-1].items[k],{g},x)
 S(3,1,'pos');S(3,2,'gen');S(4,1,'pair');S(4,2,'wh');S(4,3,'seq');S(5,2,'sent5',{d:'يرتب جملة طويلة'});S(6,0,'story');S(6,1,'infer')
 S(6,2,'tale1',{n:['حكاية الكورة','حكاية الكورة'],d:['يسمع، ويجاوب، ويحكي','يسمع، ويجاوب، ويحكي']})
@@ -56,7 +91,7 @@ s2:[['s2a',['الدنيا كانت بتمطر، وليلى لقت قطة صغي�
 window.MORE={AL,
 games(X){const {L,W,shuf}=X,t=a=>L(a[0],a[1]),al=k=>AL[k]?t(AL[k]):'ال'+W(k),P=(q,a,o,x)=>({k:'pick',q:t(q),a,o:shuf(o),...x})
 const O=(q,s,x)=>({k:'ord',q:t(q),s,o:shuf(s.map((_,i)=>i)),...x}),TX=(q,big,o,x)=>{const r=shuf(o.map((_,i)=>i));return {k:'opt',q:t(q),big,o:r.map(i=>t(o[i])),a:r.indexOf(0),sy:t(o[0]),...x}}
-const cat=i=>()=>{const c=D.cats[i];return shuf(c.w).slice(0,5).map(a=>({k:'pick',q:c.t==1?L('مين ','مين ')+W(a)+'؟':L('فين ','وين ')+(c.t==2?'اللون ':'')+al(a)+'؟',a,o:shuf([a,...shuf(c.w.filter(x=>x!=a)).slice(0,3)])}))}
+const cat=i=>()=>{const c=D.cats[i];return shuf(c.w).slice(0,8).map(a=>({k:'pick',q:c.t==1?L('مين ','مين ')+W(a)+'؟':L('فين ','وين ')+(c.t==2?'اللون ':'')+al(a)+'؟',a,o:shuf([a,...shuf(c.w.filter(x=>x!=a&&far(a,x))).slice(0,3)])}))}
 const tale=(s,q)=>()=>[...T[s].map(([img,x])=>({k:'scene',q:t(x),img})),...q(),{k:'retell',q:L('احكي إنت الحكاية','احكي أنت الحكاية'),s:T[s].map(x=>x[0]),all:T[s].map(x=>t(x[1])).join(' ')}]
 return {...Object.fromEntries(D.cats.map((_,i)=>['cat_'+i,cat(i)])),
 pos:()=>[...shuf(['c_on','c_under','c_in','c_by']).map(a=>P(D.words[a].map((x,i)=>['فين «','وين «'][i]+x+'»؟'),a,['c_on','c_under','c_in','c_by'],{sy:W(a)})),
