@@ -24,13 +24,13 @@ const FU=[[/^(طب |طيب |و)?(اعمل ايه|اعمله ازاي|ازاي|ت
 const SOS=/(اذي|اموت|هموت|انتحر|اقتل|موت) ?(نفسي|ابني|بنتي|طفلي)|نفسي اموت|عايزه اموت|هاذي|اخلص من نفسي|منهاره/
 function reply(raw){const q=nz(raw);if(SOS.test(q)){wait=0;return {a:T.sos,sos:1}}
 // سؤال متابعة على آخر موضوع
-if(cur&&q.split(' ').length<6)for(const [re,i] of FU)if(re.test(q)){const s=VAULT.SRC[cur.s];return i==3?{a:[`الكلام ده مبني على: ${s[0]}. والدكتور أحمد هو اللي يأكده على حالة طفلك.`,`هذا الكلام مبني على: ${s[0]}. والدكتور أحمد هو من يؤكده على حالة طفلك.`],s:cur.s}:{a:i==1?join(any(HOME),part(cur,1)):part(cur,i),b:i==2&&cur.b,s:cur.s}}
+if(cur&&q.split(' ').length<6)for(const [re,i] of FU)if(re.test(q)){const s=VAULT.SRC[cur.s];return i==3?{a:['الكلام ده من مرجع علمي معروف، ولينك المرجع مكتوب تحت. والدكتور أحمد هو اللي يأكده على حالة طفلك.',`هذا الكلام مبني على: ${s[0]}. والدكتور أحمد هو من يؤكده على حالة طفلك.`],s:cur.s}:{a:i==1?join(any(HOME),part(cur,1)):part(cur,i),b:i==2&&cur.b,s:cur.s}}
 const g=age(q,wait),by=n=>{const x=T.age.find(x=>n<=x[0]);return {a:[x[1],x[2]],b:x[3]}}
 let best=0,hit=null;for(const k of KB){const n=k.ks.filter(x=>has(q,x)).reduce((a,x)=>a+x.length+(x.length<4?3:0),0);if(n>best){best=n;hit=k}}
 const late=LATE.some(k=>has(q,k)),fv=find(q)
 // علامات لازم تتقال الأول مهما كان باقي السؤال: مابيردش على اسمه، أو بطّل كلام
 const red=/(مابيردش|مش بيرد|ما بيردش|مابتردش|مش بترد)( علي)?( اسم|.*اسم)|مابيبصش|مش بيبص|بطل كلام|بطل يتكلم|بطلت تتكلم|كان بيتكلم و|كانت بتتكلم و/.test(q)
-if(!red&&fv.length&&fv[0].n>=best*.6){wait=0;const v=cur=fv[0].v,op=FEEL.test(q)?any(OPF):any(OPN);let a=join(op,part(v,0),any(HOME),part(v,1),part(v,2));const w=fv[1];if(w&&w.n>8&&w.v!=v)a=join(a,[`وبخصوص ${w.v.n[0]}: ${w.v.p[0][1]}`,`وبخصوص ${w.v.n[1]}: ${w.v.p[1][1]}`]);return {a,b:v.b||w?.v.b,s:v.s}}if(wait&&g&&best<6){wait=0;return by(g)}
+if(!red&&fv.length&&fv[0].n>=best*.6){wait=0;const v=cur=fv[0].v,op=FEEL.test(q)?any(OPF):any(OPN);let a=join(op,part(v,0),any(HOME),part(v,1),part(v,2));const w=fv[1];if(w&&w.n>8&&w.v!=v)a=join(a,[`وعن الموضوع التاني: ${w.v.p[0][1]}`,`وبخصوص ${w.v.n[1]}: ${w.v.p[1][1]}`]);return {a,b:v.b||w?.v.b,s:v.s}}if(wait&&g&&best<6){wait=0;return by(g)}
 if(hit&&(best>4||!late)){wait=0;return {a:hit.a,b:hit.b}}
 if(late){if(g){wait=0;return by(g)}wait=1;return {a:T.ask}}
 if(hit)return {a:hit.a,b:hit.b};if(g){return by(g)}return {a:T.none,b:1}}
